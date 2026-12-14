@@ -1,24 +1,30 @@
-# 💫 About Me:
-Hi there 👋, I'm Tanvi Korada<br><br><p align="center"><br>  <img src="https://readme-typing-svg.demolab.com/?lines=AI+Enthusiast;Prompt+Engineer;Tech+Builder;Future+Startup+Founder&center=true&width=500&height=45" /><br></p><p align="center"><br>  <img src="https://komarev.com/ghpvc/?username=tanvikorada&label=Profile%20Views&color=blueviolet&style=flat" /><br>  <img src="https://img.shields.io/github/followers/tanvikorada?label=Followers&style=social" /><br></p><br>---<br><br>🌟 About Me<br><br>I build AI-powered digital products that solve real-world problems. From intelligent chatbots to AI-integrated websites and practical mobile apps, I focus on transforming ideas into scalable solutions.<br><br>💡 Strong believer in: Build → Experiment → Improve → Repeat<br><br><br>---<br><br>🚀 Current Focus<br><br>🤖 AI-powered web applications<br><br>💬 Conversational AI & chatbot systems<br><br>🌐 Full-Stack AI-powered web applications (Frontend + Backend + AI integration)<br><br>📱 Productivity & utility-based mobile apps<br><br>📊 Understanding tech + stock market trends<br><br><br><br>---<br><br>🤝 Open to Collaborate On<br><br>AI-based SaaS ideas<br><br>Chatbot ecosystems<br><br>Startup-oriented tech projects<br><br>Impact-driven digital solutions<br><br>Beginner-friendly innovation projects<br><br><br><br>---<br><br>🆘 Exploring & Improving In<br><br>Backend integrations & APIs<br><br>Cloud deployment & scalable systems<br><br>Android SDK & deployment workflows<br><br>Production-ready architecture design<br><br><br><br>---<br><br>🌱 Currently Learning<br><br>✨ Advanced Prompt Engineering<br><br>🗄️ DBMS & SQL optimization<br><br>🔁 Data Structures & Algorithms<br><br>🧠 AI-first product thinking<br><br>📈 Practical Market & Financial Analysis<br><br><br><br>---<br><br>🛠️ Tech Stack<br><br><p><br>  <img src="https://img.shields.io/badge/AI-Projects-blueviolet" /><br>  <img src="https://img.shields.io/badge/Chatbots-Design-success" /><br>  <img src="https://img.shields.io/badge/DBMS-SQL-blue" /><br>  <img src="https://img.shields.io/badge/Android-Development-green" /><br>  <img src="https://img.shields.io/badge/Full--Stack-AI%20Development-orange" /><br></p><br>---<br><br>📌 Featured Projects<br><br>🤖 AI Chatbot Systems<br><br>Designing conversational bots with personalized tone, workflows, and automation.<br><br>🌐 AI-Powered Websites<br><br>Building smart websites with AI integrations, automation, and enhanced UX.<br><br>📱 Medicine Reminder & Utility Apps<br><br>Practical applications solving everyday problems with simple yet effective tech.<br><br><br>---<br><br>📊 GitHub Analytics<br><br><p align="center"><br>  <img src="https://github-readme-stats.vercel.app/api?username=tanvikorada&show_icons=true&theme=tokyonight" height="165" /><br>  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tanvikorada&theme=tokyonight" height="165" /><br></p><p align="center"><br>  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvikorada&layout=compact&theme=tokyonight" /><br></p><br>---<br><br>⚡ Fun Fact<br><br>I love merging AI with real life — whether it’s a reminder app, a conversational AI system, or an intelligent business website. Every project is a step toward building impactful tech products.<br><br><br>---<br><br>📈 Growth Philosophy<br><br>> "Build boldly. Learn continuously. Improve relentlessly."<br><br><br><br><br>---<br><br>⭐ Let’s Build Something Meaningful<br><br>Open to collaborations, internships, innovative ideas, and tech conversations.
+# Hi, I'm Tanvi Korada
 
+Full-stack AI developer with a cloud specialization. I build web apps that put LLMs to work on real problems, from a shrimp hatchery in Andhra Pradesh to government compliance checks.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/being_tanvi_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Korada Tanvi) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/KoradaTanvi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanvikorada@gmail.com) 
+B.Tech CSE (Cloud Computing), SRM Institute of Science and Technology, Chennai, 2024 to 2028.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tanvikorada&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Tanvikorada&theme=cobalt&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanvikorada&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Featured projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Tanvikorada&theme=cobalt&no-frame=false&no-bg=false&margin-w=4)
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Orbit** | Four AI agents (researcher, analyst, strategist, writer) plan, research the live web and hand back finished work. Hand-written streaming tool-use loop, sign-in, saved run history and daily limits. | Next.js, TypeScript, Supabase, Gemini / Claude | [Live](https://orbit-ai-agents.vercel.app) · [Code](https://github.com/Tanvikorada/orbit-ai-agents) |
+| **ShrimpCount AI** | Counts shrimp larvae from a photo of a sample tray, built with a pilot hatchery. Counting API plus an installable phone app in Telugu, Hindi and Tamil. | Python, FastAPI, OpenCV, React, Supabase | [Live](https://shrimpcount-ai.vercel.app) · [Code](https://github.com/Tanvikorada/shrimpcount) |
+| **SatyaLabel** (Smart India Hackathon) | Checks packaged-product labels against the Legal Metrology Rules, 2011: OCR, rule checks, violation reports as PDF. | Next.js, Express, PostgreSQL | [Code](https://github.com/Tanvikorada/SIH26034-SatyaLabel) |
+| **Field drug-test companion** (Smart India Hackathon) | Reads colour spot tests and test strips from a phone photo and keeps signed, tamper-evident records. | Next.js, TypeScript, Prisma | [Code](https://github.com/Tanvikorada/SIH26231-companion) |
+| **Healthcare analytics** | Hospital readmission-risk model with a live dashboard and an AI assistant. | FastAPI, scikit-learn, React, Docker | [Code](https://github.com/Tanvikorada/bde-healthcare-analytics) |
+| **StudentOS** | AI workspace for students: tasks, GPA, notes, resume and interview prep in one place. | React, Firebase, Gemini | [Live](https://studentos-alpha.vercel.app) · [Code](https://github.com/Tanvikorada/studentos) |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## Stack
 
----
-[![](https://visitcount.itsvg.in/api?id=Tanvikorada&icon=2&color=0)](https://visitcount.itsvg.in)
+**Languages:** TypeScript, JavaScript, Python, SQL
+**Frontend:** React, Next.js, Tailwind CSS
+**Backend:** Node.js, Express, FastAPI
+**Data:** PostgreSQL, Supabase, Prisma, Firebase
+**AI:** LLM APIs (Gemini, Claude, Groq), tool-use agents, OCR, OpenCV
+**Deploy:** Vercel, Render, Docker, GitHub Actions
+**Learning now:** AWS
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Contact
+
+[Portfolio](https://tanvikorada.vercel.app) · [LinkedIn](https://www.linkedin.com/in/koradatanvi) · tanvikorada@gmail.com
